@@ -19,7 +19,7 @@ Much clearer module API
 Auto logging (Track the whole workflow in a human readable format)
 
 
-# Example brainstorm of how a new function declaration should look like.
+## Example brainstorm of how a new function declaration should look like.
 
 class myFunction:
     inputs  []  // holds Value objects or something similar to it
