@@ -20,6 +20,8 @@ Auto logging (Track the whole workflow in a human readable format)
 
 
 ## Example brainstorm of how a new function declaration should look like.
+The aim of the new structure is to make it very simple to define a function block. xmls should be eliminated and everything should be self contained in one file. 
+More advanced things should be possible to do with a clearer api and better separation between updates,adds and other features listed above
 
 class myFunction:
     inputs  []  // holds Value objects or something similar to it
